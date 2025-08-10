@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Courses</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>LearnHub</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="#">My Learning</a></li>
+                    <li><a href="#">Account</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>All Courses</h2>
+        <div class="filters">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="programming">Programming</option>
+                <option value="design">Design</option>
+                <option value="business">Business</option>
+            </select>
+            <select id="level-filter">
+                <option value="all">All Levels</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+        </div>
+
+        <div class="course-grid">
+            <div class="course-card" onclick="location.href='course-detail.html'">
+                <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                <h4>Introduction to JavaScript</h4>
+                <p>Learn the fundamentals of JavaScript programming.</p>
+                <div class="course-meta">
+                    <span class="level beginner">Beginner</span>
+                    <span class="duration">4 hours</span>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                <h4>Advanced CSS Techniques</h4>
+                <p>Take your CSS skills to the next level.</p>
+                <div class="course-meta">
+                    <span class="level intermediate">Intermediate</span>
+                    <span class="duration">6 hours</span>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                <h4>React Fundamentals</h4>
+                <p>Build modern web applications with React.</p>
+                <div class="course-meta">
+                    <span class="level intermediate">Intermediate</span>
+                    <span class="duration">8 hours</span>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                <h4>UI/UX Design Principles</h4>
+                <p>Learn essential design principles for digital products.</p>
+                <div class="course-meta">
+                    <span class="level beginner">Beginner</span>
+                    <span class="duration">5 hours</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+           
+        </div>
+    </footer>
+</body>
+</html>

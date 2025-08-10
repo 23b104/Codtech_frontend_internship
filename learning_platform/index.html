@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>LearnHub</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="#">My Learning</a></li>
+                    <li><a href="#">Account</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Expand Your Knowledge</h2>
+            <p>Start learning from our extensive collection of courses today.</p>
+            <a href="courses.html" class="btn">Browse Courses</a>
+        </section>
+
+        <section class="featured-courses">
+            <h3>Featured Courses</h3>
+            <div class="course-grid">
+                <div class="course-card" onclick="location.href='course-detail.html'">
+                    <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                    <h4>Introduction to JavaScript</h4>
+                    <p>Learn the fundamentals of JavaScript programming.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 30%"></div>
+                    </div>
+                    <span>30% Complete</span>
+                </div>
+                <div class="course-card">
+                    <img src="https://via.placeholder.com/300x150" alt="Course Image">
+                    <h4>Web Design Basics</h4>
+                    <p>Master HTML and CSS to create beautiful websites.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 0%"></div>
+                    </div>
+                    <span>Not Started</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

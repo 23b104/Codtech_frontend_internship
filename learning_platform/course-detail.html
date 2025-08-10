@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Course Detail</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>LearnHub</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="#">My Learning</a></li>
+                    <li><a href="#">Account</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container course-detail">
+        <div class="course-header">
+            <h2>Introduction to JavaScript</h2>
+            <p class="instructor">Instructor: John Doe</p>
+            <div class="course-meta">
+                <span class="level beginner">Beginner</span>
+                <span class="duration">4 hours</span>
+                <span class="students">1,245 students</span>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress" style="width: 30%"></div>
+                </div>
+                <span>30% Complete</span>
+            </div>
+        </div>
+
+        <div class="course-content">
+            <div class="video-player">
+                <iframe width="100%" height="400" src="https://www.youtube.com/embed/PkZNo7MFNFg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <div class="course-tabs">
+                <button class="tab-btn active" onclick="openTab('overview')">Overview</button>
+                <button class="tab-btn" onclick="openTab('curriculum')">Curriculum</button>
+                <button class="tab-btn" onclick="openTab('resources')">Resources</button>
+            </div>
+
+            <div id="overview" class="tab-content active">
+                <h3>About This Course</h3>
+                <p>This course will teach you the fundamentals of JavaScript, the programming language of the web. You'll learn from basic concepts like variables and functions to more advanced topics like object-oriented programming and asynchronous JavaScript.</p>
+                
+                <h3>What You'll Learn</h3>
+                <ul>
+                    <li>JavaScript syntax and basic programming concepts</li>
+                    <li>Working with the DOM to create interactive web pages</li>
+                    <li>Event handling and asynchronous programming</li>
+                    <li>ES6+ features like arrow functions and classes</li>
+                </ul>
+            </div>
+
+            <div id="curriculum" class="tab-content">
+                <h3>Course Curriculum</h3>
+                <div class="module">
+                    <div class="module-header">
+                        <h4>Module 1: JavaScript Basics</h4>
+                        <span>2 lessons</span>
+                    </div>
+                    <div class="lessons">
+                        <div class="lesson completed">
+                            <span>✓</span>
+                            <p>Introduction to JavaScript</p>
+                            <span>15 min</span>
+                        </div>
+                        <div class="lesson active">
+                            <span>▶</span>
+                            <p>Variables and Data Types</p>
+                            <span>20 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="module">
+                    <div class="module-header">
+                        <h4>Module 2: Functions and Control Flow</h4>
+                        <span>3 lessons</span>
+                    </div>
+                    <div class="lessons">
+                        <div class="lesson">
+                            <span>○</span>
+                            <p>Functions in JavaScript</p>
+                            <span>25 min</span>
+                        </div>
+                        <div class="lesson">
+                            <span>○</span>
+                            <p>Conditional Statements</p>
+                            <span>15 min</span>
+                        </div>
+                        <div class="lesson">
+                            <span>○</span>
+                            <p>Loops and Iteration</p>
+                            <span>20 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="resources" class="tab-content">
+                <h3>Course Resources</h3>
+                <div class="resources-list">
+                    <div class="resource">
+                        <h4>JavaScript Cheat Sheet</h4>
+                        <p>A quick reference guide for JavaScript syntax and common patterns.</p>
+                        <a href="#" class="btn">Download</a>
+                    </div>
+                    <div class="resource">
+                        <h4>Practice Exercises</h4>
+                        <p>Additional exercises to reinforce your learning.</p>
+                        <a href="#" class="btn">Download</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
